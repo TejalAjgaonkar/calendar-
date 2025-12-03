@@ -1,0 +1,43 @@
+body{
+    display: flex;
+    justify-content: center;
+    margin-top: 250px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(177, 167, 242);
+}
+.calendar-container{
+    text-align: center;
+    background-color: white;
+    width: 250px;
+    height: 240px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0 0 0 .3);
+    overflow: hidden;
+}
+.month-name{
+    margin: 0;
+    padding: 15px;
+    background-color: rgb(148, 62, 228);
+    border-color: whitesmoke;
+    color: white;
+    padding-bottom: 5px;
+    font-size: larger;
+    text-align: center;
+}
+.month-day{
+    color: grey;
+    font-size: large;
+}
+.date{
+    font-weight: bolder;
+    font-size: 50px;
+    margin-top:1px;
+   padding-top:14px
+}
+.year{
+    font-size: 20px;
+    color: grey;
+    font-weight: 500;
+    padding-bottom: 2px;
+    font-size: large;
+}
